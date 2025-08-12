@@ -26,6 +26,7 @@ print(cond_set)
 df_sorted = df.sort_values(by="Age", ascending=False)
 print(df_sorted.head(5))
 
+#mean
 mean_age_per_class = df.groupby("Pclass")["Age"].mean()
 print(mean_age_per_class)
 
